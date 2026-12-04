@@ -1,0 +1,13 @@
+lab,task,stage,model,Accuracy,F1,ROC-AUC,MAE,RMSE,R2
+1,classification,baseline,"KNN sklearn (k=5, raw)",0.6857142857142857,0.6666666666666666,0.7318779229156587,,,
+1,regression,baseline,"KNN sklearn (k=5, raw)",,,,1.6213373403456048,2.100843569016405,0.2078065285973485
+1,classification,baseline_h1,"KNN sklearn (k=5, scaled)",0.7492063492063492,0.7392739273927392,0.7984599258184164,,,
+1,regression,baseline_h1,"KNN sklearn (k=5, scaled)",,,,1.6221888304532932,2.0799954728417855,0.223451460516207
+1,classification,baseline_h2,KNN sklearn (GridSearchCV),0.7714285714285715,0.7631578947368421,0.8308942106111917,,,
+1,regression,baseline_h2,KNN sklearn (GridSearchCV),,,,1.463168329610785,1.9418027745761117,0.3232097985015474
+1,classification,improved,KNN sklearn (scaled + гиперпараметры),0.7714285714285715,0.7631578947368421,0.8308942106111917,,,
+1,regression,improved,KNN sklearn (scaled + гиперпараметры),,,,1.4787179105803274,1.9543075176861937,0.31446499924049776
+1,classification,own,"KNN собственный (k=5, raw)",0.692063492063492,0.6777408637873754,0.7374213836477987,,,
+1,regression,own,"KNN собственный (k=5, raw)",,,,1.6213373403456048,2.100843569016405,0.2078065285973485
+1,classification,own_improved,KNN собственный (scaled + гиперпараметры),0.7714285714285715,0.7631578947368421,0.8308740525721657,,,
+1,regression,own_improved,KNN собственный (scaled + гиперпараметры),,,,1.4787179113997084,1.9543075184725978,0.3144649986887855

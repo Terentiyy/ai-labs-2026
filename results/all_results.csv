@@ -1,0 +1,61 @@
+lab,task,stage,model,Accuracy,F1,ROC-AUC,MAE,RMSE,R2,algorithm
+1,classification,baseline,"KNN sklearn (k=5, raw)",0.6857142857142857,0.6666666666666666,0.7318779229156587,,,,KNN
+1,regression,baseline,"KNN sklearn (k=5, raw)",,,,1.6213373403456048,2.100843569016405,0.2078065285973485,KNN
+1,classification,baseline_h1,"KNN sklearn (k=5, scaled)",0.7492063492063492,0.7392739273927392,0.7984599258184164,,,,KNN
+1,regression,baseline_h1,"KNN sklearn (k=5, scaled)",,,,1.6221888304532932,2.079995472841785,0.223451460516207,KNN
+1,classification,baseline_h2,KNN sklearn (GridSearchCV),0.7714285714285715,0.7631578947368421,0.8308942106111917,,,,KNN
+1,regression,baseline_h2,KNN sklearn (GridSearchCV),,,,1.463168329610785,1.941802774576112,0.3232097985015474,KNN
+1,classification,improved,KNN sklearn (scaled + гиперпараметры),0.7714285714285715,0.7631578947368421,0.8308942106111917,,,,KNN
+1,regression,improved,KNN sklearn (scaled + гиперпараметры),,,,1.4787179105803274,1.9543075176861937,0.3144649992404977,KNN
+1,classification,own,"KNN собственный (k=5, raw)",0.692063492063492,0.6777408637873754,0.7374213836477987,,,,KNN
+1,regression,own,"KNN собственный (k=5, raw)",,,,1.6213373403456048,2.100843569016405,0.2078065285973485,KNN
+1,classification,own_improved,KNN собственный (scaled + гиперпараметры),0.7714285714285715,0.7631578947368421,0.8308740525721657,,,,KNN
+1,regression,own_improved,KNN собственный (scaled + гиперпараметры),,,,1.4787179113997084,1.9543075184725975,0.3144649986887855,KNN
+2,classification,baseline,LogisticRegression sklearn (default),0.8063492063492064,0.8134556574923547,0.8893323657474601,,,,Lin/LogReg
+2,regression,baseline,LinearRegression sklearn (default),,,,1.5220560547664432,1.9589894666932863,0.3111763821051475,Lin/LogReg
+2,classification,baseline_h1,LogisticRegression (scaled),0.8031746031746032,0.808641975308642,0.8879616190936945,,,,Lin/LogReg
+2,regression,baseline_h1,LinearRegression (scaled),,,,1.522056054766443,1.9589894666932863,0.3111763821051475,Lin/LogReg
+2,classification,baseline_h2,LogisticRegression (scaled + GridSearchCV),0.8095238095238095,0.8170731707317073,0.8889292049669408,,,,Lin/LogReg
+2,regression,baseline_h2,Ridge (scaled + GridSearchCV),,,,1.5220560959349752,1.9589894711753129,0.3111763789531903,Lin/LogReg
+2,classification,improved,LogisticRegression (scaled + регуляризация),0.8095238095238095,0.8170731707317073,0.8889292049669408,,,,Lin/LogReg
+2,regression,improved,Ridge (scaled + alpha),,,,1.5220560959349752,1.9589894711753129,0.3111763789531903,Lin/LogReg
+2,classification,own,"LogReg собственная (raw, GD)",0.6698412698412698,0.5517241379310345,0.7403644573455893,,,,Lin/LogReg
+2,regression,own,"LinReg собственная (raw, нормальные уравнения)",,,,1.5220560547641258,1.9589894666959204,0.3111763821032953,Lin/LogReg
+2,classification,own_improved,"LogReg собственная (scaled, GD)",0.8,0.8061538461538461,0.8876390904692791,,,,Lin/LogReg
+2,regression,own_improved,"LinReg собственная (Ridge, scaled)",,,,1.5220560315964176,1.958989493031808,0.3111763635827453,Lin/LogReg
+3,classification,baseline,DecisionTree sklearn (default),0.726984126984127,0.7345679012345679,0.72677793904209,,,,DecisionTree
+3,regression,baseline,DecisionTree sklearn (default),,,,1.9732031054345105,2.708706316184507,-0.3169450937443814,DecisionTree
+3,classification,baseline_h1,DecisionTree (max_depth=2),0.8317460317460318,0.8490028490028491,0.8361554587969682,,,,DecisionTree
+3,regression,baseline_h1,DecisionTree (max_depth=5),,,,1.545288637445426,2.0033502333447646,0.2796267298521177,DecisionTree
+3,classification,baseline_h2,DecisionTree (GridSearchCV),0.8317460317460318,0.8490028490028491,0.8638122883405902,,,,DecisionTree
+3,regression,baseline_h2,DecisionTree (GridSearchCV),,,,1.5357816328862857,1.9950141189267252,0.2856093284045723,DecisionTree
+3,classification,improved,DecisionTree (подобранные параметры),0.8317460317460318,0.8490028490028491,0.8638122883405902,,,,DecisionTree
+3,regression,improved,DecisionTree (подобранные параметры),,,,1.5357816328862857,1.9950141189267252,0.2856093284045723,DecisionTree
+3,classification,own,DecisionTree собственный (без регуляризации),0.7238095238095238,0.7272727272727273,0.7237542331881953,,,,DecisionTree
+3,regression,own,DecisionTree собственный (без регуляризации),,,,1.966441272226396,2.7089374482761093,-0.3171698514147476,DecisionTree
+3,classification,own_improved,DecisionTree собственный (регуляризованный),0.8317460317460318,0.8490028490028491,0.8640743428479277,,,,DecisionTree
+3,regression,own_improved,DecisionTree собственный (регуляризованный),,,,1.5357816328862857,1.9950141189267252,0.2856093284045723,DecisionTree
+4,classification,baseline,RandomForest sklearn (default),0.7777777777777778,0.7878787878787878,0.8738106756974682,,,,RandomForest
+4,regression,baseline,RandomForest sklearn (default),,,,1.472048668503214,1.9146864434050237,0.3419799111308169,RandomForest
+4,classification,baseline_h1,RandomForest (n_estimators=200),0.7777777777777778,0.7904191616766467,0.8786284470246735,,,,RandomForest
+4,regression,baseline_h1,RandomForest (n_estimators=200),,,,1.470203689790467,1.9107544982896028,0.3446797184876122,RandomForest
+4,classification,baseline_h2,RandomForest (GridSearchCV),0.8031746031746032,0.8176470588235294,0.8746774713755846,,,,RandomForest
+4,regression,baseline_h2,RandomForest (GridSearchCV),,,,1.4590901160363972,1.8949743065795084,0.3554591024106053,RandomForest
+4,classification,improved,RandomForest (подобранные параметры),0.8031746031746032,0.8176470588235294,0.8746774713755846,,,,RandomForest
+4,regression,improved,RandomForest (подобранные параметры),,,,1.458901118624259,1.8926651921931528,0.3570289515228352,RandomForest
+4,classification,own,"RandomForest собственный (100 деревьев, depth=10)",0.8158730158730159,0.8323699421965318,0.8708071278825996,,,,RandomForest
+4,regression,own,"RandomForest собственный (100 деревьев, depth=10)",,,,1.4863151488038493,1.922990353274656,0.3362599266454776,RandomForest
+4,classification,own_improved,RandomForest собственный (подобранные параметры),0.8031746031746032,0.8165680473372781,0.8692549588776004,,,,RandomForest
+4,regression,own_improved,RandomForest собственный (подобранные параметры),,,,1.485926091448459,1.927130488866952,0.3333988285165212,RandomForest
+5,classification,baseline,GradientBoosting sklearn (default),0.7968253968253968,0.8012422360248447,0.8662715691017577,,,,GradientBoosting
+5,regression,baseline,GradientBoosting sklearn (default),,,,1.4963167310016117,1.9445457665723704,0.3212963793557604,GradientBoosting
+5,classification,baseline_h1,GradientBoosting (lr=0.05),0.7777777777777778,0.7878787878787878,0.8681664247701985,,,,GradientBoosting
+5,regression,baseline_h1,GradientBoosting (lr=0.05),,,,1.49194398013484,1.9349209864308747,0.3279984141755868,GradientBoosting
+5,classification,baseline_h2,GradientBoosting (GridSearchCV),0.8031746031746032,0.808641975308642,0.8671182067408484,,,,GradientBoosting
+5,regression,baseline_h2,GradientBoosting (GridSearchCV),,,,1.488660402413259,1.9360548861593805,0.3272105725127912,GradientBoosting
+5,classification,improved,GradientBoosting (подобранные параметры),0.8031746031746032,0.808641975308642,0.8671182067408484,,,,GradientBoosting
+5,regression,improved,GradientBoosting (подобранные параметры),,,,1.488660402413259,1.9360548861593805,0.3272105725127912,GradientBoosting
+5,classification,own,"GradientBoosting собственный (40 деревьев, depth=3)",0.8317460317460318,0.8490028490028491,0.8850588614739558,,,,GradientBoosting
+5,regression,own,"GradientBoosting собственный (40 деревьев, depth=3)",,,,1.5098898950520203,1.9453097453546653,0.3207629724980505,GradientBoosting
+5,classification,own_improved,GradientBoosting собственный (подобранные параметры),0.819047619047619,0.8308605341246291,0.884877439122722,,,,GradientBoosting
+5,regression,own_improved,GradientBoosting собственный (подобранные параметры),,,,1.496627179174953,1.9447782665361992,0.3211340710125266,GradientBoosting

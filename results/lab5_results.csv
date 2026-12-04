@@ -1,0 +1,13 @@
+lab,task,stage,model,Accuracy,F1,ROC-AUC,MAE,RMSE,R2
+5,classification,baseline,GradientBoosting sklearn (default),0.7968253968253968,0.8012422360248447,0.8662715691017577,,,
+5,regression,baseline,GradientBoosting sklearn (default),,,,1.4963167310016117,1.9445457665723704,0.3212963793557604
+5,classification,baseline_h1,GradientBoosting (lr=0.05),0.7777777777777778,0.7878787878787878,0.8681664247701985,,,
+5,regression,baseline_h1,GradientBoosting (lr=0.05),,,,1.49194398013484,1.9349209864308747,0.32799841417558684
+5,classification,baseline_h2,GradientBoosting (GridSearchCV),0.8031746031746032,0.808641975308642,0.8671182067408484,,,
+5,regression,baseline_h2,GradientBoosting (GridSearchCV),,,,1.488660402413259,1.9360548861593805,0.3272105725127912
+5,classification,improved,GradientBoosting (подобранные параметры),0.8031746031746032,0.808641975308642,0.8671182067408484,,,
+5,regression,improved,GradientBoosting (подобранные параметры),,,,1.488660402413259,1.9360548861593805,0.3272105725127912
+5,classification,own,"GradientBoosting собственный (40 деревьев, depth=3)",0.8317460317460318,0.8490028490028491,0.8850588614739558,,,
+5,regression,own,"GradientBoosting собственный (40 деревьев, depth=3)",,,,1.5098898950520203,1.9453097453546653,0.3207629724980505
+5,classification,own_improved,GradientBoosting собственный (подобранные параметры),0.819047619047619,0.8308605341246291,0.884877439122722,,,
+5,regression,own_improved,GradientBoosting собственный (подобранные параметры),,,,1.496627179174953,1.9447782665361992,0.32113407101252667

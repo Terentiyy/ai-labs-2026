@@ -1,0 +1,13 @@
+lab,task,stage,model,Accuracy,F1,ROC-AUC,MAE,RMSE,R2
+3,classification,baseline,DecisionTree sklearn (default),0.726984126984127,0.7345679012345679,0.72677793904209,,,
+3,regression,baseline,DecisionTree sklearn (default),,,,1.9732031054345105,2.708706316184507,-0.3169450937443814
+3,classification,baseline_h1,DecisionTree (max_depth=2),0.8317460317460318,0.8490028490028491,0.8361554587969682,,,
+3,regression,baseline_h1,DecisionTree (max_depth=5),,,,1.545288637445426,2.0033502333447646,0.2796267298521177
+3,classification,baseline_h2,DecisionTree (GridSearchCV),0.8317460317460318,0.8490028490028491,0.8638122883405902,,,
+3,regression,baseline_h2,DecisionTree (GridSearchCV),,,,1.5357816328862857,1.9950141189267254,0.2856093284045723
+3,classification,improved,DecisionTree (подобранные параметры),0.8317460317460318,0.8490028490028491,0.8638122883405902,,,
+3,regression,improved,DecisionTree (подобранные параметры),,,,1.5357816328862857,1.9950141189267254,0.2856093284045723
+3,classification,own,DecisionTree собственный (без регуляризации),0.7238095238095238,0.7272727272727273,0.7237542331881953,,,
+3,regression,own,DecisionTree собственный (без регуляризации),,,,1.9664412722263962,2.7089374482761093,-0.31716985141474763
+3,classification,own_improved,DecisionTree собственный (регуляризованный),0.8317460317460318,0.8490028490028491,0.8640743428479277,,,
+3,regression,own_improved,DecisionTree собственный (регуляризованный),,,,1.5357816328862857,1.9950141189267254,0.2856093284045723

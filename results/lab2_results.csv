@@ -1,0 +1,13 @@
+lab,task,stage,model,Accuracy,F1,ROC-AUC,MAE,RMSE,R2
+2,classification,baseline,LogisticRegression sklearn (default),0.8063492063492064,0.8134556574923547,0.8893323657474601,,,
+2,regression,baseline,LinearRegression sklearn (default),,,,1.5220560547664432,1.9589894666932866,0.31117638210514753
+2,classification,baseline_h1,LogisticRegression (scaled),0.8031746031746032,0.808641975308642,0.8879616190936945,,,
+2,regression,baseline_h1,LinearRegression (scaled),,,,1.522056054766443,1.9589894666932866,0.31117638210514753
+2,classification,baseline_h2,LogisticRegression (scaled + GridSearchCV),0.8095238095238095,0.8170731707317073,0.8889292049669408,,,
+2,regression,baseline_h2,Ridge (scaled + GridSearchCV),,,,1.5220560959349752,1.9589894711753129,0.3111763789531903
+2,classification,improved,LogisticRegression (scaled + регуляризация),0.8095238095238095,0.8170731707317073,0.8889292049669408,,,
+2,regression,improved,Ridge (scaled + alpha),,,,1.5220560959349752,1.9589894711753129,0.3111763789531903
+2,classification,own,"LogReg собственная (raw, GD)",0.6698412698412698,0.5517241379310345,0.7403644573455893,,,
+2,regression,own,"LinReg собственная (raw, нормальные уравнения)",,,,1.5220560547641258,1.9589894666959204,0.31117638210329535
+2,classification,own_improved,"LogReg собственная (scaled, GD)",0.8,0.8061538461538461,0.8876390904692791,,,
+2,regression,own_improved,"LinReg собственная (Ridge, scaled)",,,,1.5220560315964176,1.9589894930318077,0.31117636358274536

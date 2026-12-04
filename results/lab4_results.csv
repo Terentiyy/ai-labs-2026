@@ -1,0 +1,13 @@
+lab,task,stage,model,Accuracy,F1,ROC-AUC,MAE,RMSE,R2
+4,classification,baseline,RandomForest sklearn (default),0.7777777777777778,0.7878787878787878,0.8738106756974682,,,
+4,regression,baseline,RandomForest sklearn (default),,,,1.472048668503214,1.9146864434050235,0.34197991113081694
+4,classification,baseline_h1,RandomForest (n_estimators=200),0.7777777777777778,0.7904191616766467,0.8786284470246735,,,
+4,regression,baseline_h1,RandomForest (n_estimators=200),,,,1.4702036897904667,1.9107544982896028,0.34467971848761225
+4,classification,baseline_h2,RandomForest (GridSearchCV),0.8031746031746032,0.8176470588235294,0.8746774713755846,,,
+4,regression,baseline_h2,RandomForest (GridSearchCV),,,,1.4590901160363972,1.8949743065795084,0.3554591024106053
+4,classification,improved,RandomForest (подобранные параметры),0.8031746031746032,0.8176470588235294,0.8746774713755846,,,
+4,regression,improved,RandomForest (подобранные параметры),,,,1.458901118624259,1.8926651921931528,0.3570289515228352
+4,classification,own,"RandomForest собственный (100 деревьев, depth=10)",0.8158730158730159,0.8323699421965318,0.8708071278825996,,,
+4,regression,own,"RandomForest собственный (100 деревьев, depth=10)",,,,1.4863151488038493,1.9229903532746562,0.33625992664547766
+4,classification,own_improved,RandomForest собственный (подобранные параметры),0.8031746031746032,0.8165680473372781,0.8692549588776004,,,
+4,regression,own_improved,RandomForest собственный (подобранные параметры),,,,1.485926091448459,1.9271304888669516,0.33339882851652125
